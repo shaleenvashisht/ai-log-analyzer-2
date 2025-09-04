@@ -1,0 +1,24 @@
+# Sample logs for testing the AI Log Analyzer
+# Copy and paste these into the "Ingest Logs" section
+
+# JSON format logs
+{"timestamp": "2024-01-15T10:30:00", "service": "web-server", "event": "startup", "severity": "info", "message": "Web server started on port 8080"}
+{"timestamp": "2024-01-15T10:31:15", "service": "database", "event": "connection", "severity": "info", "message": "Database connection established"}
+{"timestamp": "2024-01-15T10:32:00", "service": "auth-service", "event": "login", "severity": "info", "message": "User login successful: john.doe@example.com"}
+{"timestamp": "2024-01-15T10:33:45", "service": "web-server", "event": "request", "severity": "info", "message": "GET /api/users - 200 OK"}
+{"timestamp": "2024-01-15T10:35:20", "service": "database", "event": "query", "severity": "warn", "message": "Slow query detected: SELECT * FROM users WHERE created_at > '2024-01-01'"}
+{"timestamp": "2024-01-15T10:36:10", "service": "auth-service", "event": "login", "severity": "error", "message": "Failed login attempt: invalid credentials for user@example.com"}
+{"timestamp": "2024-01-15T10:37:00", "service": "web-server", "event": "error", "severity": "error", "message": "Internal server error: 500 - Database connection timeout"}
+{"timestamp": "2024-01-15T10:38:30", "service": "monitoring", "event": "alert", "severity": "warn", "message": "High memory usage detected: 85% on web-server-01"}
+{"timestamp": "2024-01-15T10:40:00", "service": "web-server", "event": "request", "severity": "info", "message": "POST /api/orders - 201 Created"}
+{"timestamp": "2024-01-15T10:41:15", "service": "payment-service", "event": "transaction", "severity": "info", "message": "Payment processed successfully: $99.99 for order #12345"}
+
+# Raw text format logs (alternative format)
+2024-01-15T11:00:00 web-server info startup "Scheduled maintenance window started"
+2024-01-15T11:01:00 database info backup "Database backup initiated"
+2024-01-15T11:02:30 web-server warn performance "Response time increased to 2.5s"
+2024-01-15T11:03:45 monitoring info health "All services healthy"
+2024-01-15T11:05:00 auth-service error rate-limit "Too many login attempts from IP 192.168.1.100"
+2024-01-15T11:06:15 web-server info maintenance "Maintenance completed successfully"
+2024-01-15T11:07:00 database info backup "Database backup completed in 5m 30s"
+2024-01-15T11:08:30 monitoring info metrics "CPU usage: 45%, Memory: 60%, Disk: 30%"

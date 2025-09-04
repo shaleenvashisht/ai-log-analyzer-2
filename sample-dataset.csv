@@ -1,0 +1,11 @@
+timestamp,service,event,severity,message
+2024-01-15T10:30:00,web-server,startup,info,Web server started on port 8080
+2024-01-15T10:31:15,database,connection,info,Database connection established
+2024-01-15T10:32:00,auth-service,login,info,User login successful: john.doe@example.com
+2024-01-15T10:33:45,web-server,request,info,GET /api/users - 200 OK
+2024-01-15T10:35:20,database,query,warn,Slow query detected: SELECT * FROM users WHERE created_at > '2024-01-01'
+2024-01-15T10:36:10,auth-service,login,error,Failed login attempt: invalid credentials for user@example.com
+2024-01-15T10:37:00,web-server,error,error,Internal server error: 500 - Database connection timeout
+2024-01-15T10:38:30,monitoring,alert,warn,High memory usage detected: 85% on web-server-01
+2024-01-15T10:40:00,web-server,request,info,POST /api/orders - 201 Created
+2024-01-15T10:41:15,payment-service,transaction,info,Payment processed successfully: $99.99 for order #12345
