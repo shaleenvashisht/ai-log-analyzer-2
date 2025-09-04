@@ -149,3 +149,27 @@ public
 # Temporary folders
 tmp/
 temp/
+
+# Frontend build artifacts
+.next/
+out/
+build/
+dist/
+
+# Frontend dependencies and caches
+frontend/.next/
+frontend/node_modules/
+frontend/package-lock.json
+
+# Python virtual environment
+backend/venv/
+.venv/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+logs.db
